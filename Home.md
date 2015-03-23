@@ -1,1 +1,1 @@
-Welcome to the cassandra wiki!
+- [Build Instructions](https://github.com/mono-plane/cassandra/wiki/Build-instructions)
